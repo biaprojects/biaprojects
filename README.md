@@ -1,11 +1,9 @@
 <h1 align="center">Beatriz Almeida</h1>
 <h3 align="center">Backend Developer</h3>
 
-<!-- <p align="center">
-  <em>Building backend solutions</em>
-</p> -->
-
-<br>
+<p align="center">
+  <em>Code is the tool. Solving real problems is the goal!</em>
+</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/bia-almeida-dev" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
